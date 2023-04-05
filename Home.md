@@ -104,6 +104,14 @@ The source code for Focus  need to be delivered with the following file extensi
 
 Analyze your delivered application source code in the CAST Management Studio using a User Defined UA Job by Selecting FOCUS from the technology list.
 
+
+
+Add the following lines in the code-scanner-config.xml file and restart console services.
+
+        <discoverer extensionId="com.castsoftware.labs.focus" dmtId="focuszosfilediscoverer"
+
+                    fileExtensions=".FEX;.fex;.MAS;.mas;.FOC;.foc" label="FOCUS"/>
+
 <a name="checks"></a>
 
 ## Checks to be performed upon analysis
