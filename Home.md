@@ -91,12 +91,12 @@ Simply right click the "combined group" schema and then select Manage Extensions
 The following points indicate how to extract source code, give instructions for source code delivery, all elements that are to be given to a technology Subject Matter Expert who has access and authorizations to source code repositories:
 The source code for Focus  need to be delivered with the following file extensions:
 
-|Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| Focus Procedure files  | *.fex   | Mandatory   | N/A   |
-| Focus Master file   | *.mas   | Mandatory   | N/A   | 
-| Focus executing procedure files   | *.foc   | Mandatory   | N/A   | 
-
+|Source Code Type                   | Required Extension |  Mandatory/Optional | Comments   |
+| --------------------------------- | ----------------- |  ------------------ | -------------   |
+| FOCUS executable procedures (FOCEXECs)           | *.fex   | Mandatory   | N/A   |
+| FOCUS Master File Description                    | *.mas   | Mandatory   | N/A   | 
+| FOCUS and XFOCUS data sources and external index | *.foc   | Mandatory   | N/A   | 
+| FOCUS Access File                                | *.acx   | Not supported  | N/A   | 
 
 
 <a name="analysis"></a>
@@ -126,14 +126,14 @@ The following objects will be displayed in CAST Enlighten.
 
 |Object ID   |Object Type   | Description |  
 | ----------------|:----------------|:----------------|
-|2006006|FOCUSTable|for TABLE FILE|
-|2006007|FOCUSTablef|for TABLEDEF FILE|
-|2006008|FOCUSDefine|for DEFINE FILE|
-|2006009|FOCUSMatch|for MATCH File|
-|2006010|FOCUSGraph|for GRAPH File|
-|2006011|FOCUSJoin|for JOIN FILE|
-|2006012|FOCUSMaster|for MASTER FILE(*mas file extension)|
-|2006013|FOCUSprocedure|for FOCUS procedure files|
+|2006006|FOCUS Table|for TABLE FILE|
+|2006007|FOCUS Tablef|for TABLEDEF FILE|
+|2006008|FOCUS Define|for DEFINE FILE|
+|2006009|FOCUS Match|for MATCH File|
+|2006010|FOCUS Graph|for GRAPH File|
+|2006011|FOCUS Join|for JOIN FILE|
+|2006012|FOCUS Master|for MASTER FILE(*.mas file extension)|
+|2006013|FOCUS Procedure|for FOCUS procedure files|
 
  
 This translates to the following in CAST Enlighten: 
@@ -145,7 +145,7 @@ This translates to the following in CAST Enlighten: 
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
 | accessLink        | FOCUS Table  | FOCUS Define   |    |
-| accessReadLink        | FOCUS procedure| FOCUS Master   |  FILTER command |
+| accessReadLink        | FOCUS Procedure| FOCUS Master   |  FILTER command |
 
 
 <a name="graphical"></a>
