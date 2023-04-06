@@ -25,11 +25,11 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This is an extenstion for Focus Language. It supports both Tibco focus and ibis Focus.
+This is an extension for the FOCUS Language (from Information Builders Inc., acquired by TIBCO).  All releases are supported.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application contains Focus source code and you want to view these object types and their links with other objects, then you should install this extension.
+If your mainframe application contains FOCUS source code and you want to view these object types and their links with other objects, then you should install this extension.
 
 Use Cases of Extension:
 - Function Point Counting
@@ -37,7 +37,7 @@ Use Cases of Extension:
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
+This extension is compatible with all AIP versions from 8.3.3, and will be also in future versions.
 It relies on UA.    
 Furthermore, it has been tested with:    
 - CAST AIP 8.3.48  
@@ -133,7 +133,7 @@ The following objects will be displayed in CAST Enlighten.
 |2006010|FOCUSGraph|for GRAPH File|
 |2006011|FOCUSJoin|for JOIN FILE|
 |2006012|FOCUSMaster|for MASTER FILE(*mas file extension)|
-|2006013|FOCUSprocedure|for focus procedure files|
+|2006013|FOCUSprocedure|for FOCUS procedure files|
 
  
 This translates to the following in CAST Enlighten: 
@@ -144,15 +144,15 @@ This translates to the following in CAST Enlighten: 
 # List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| accessLink        | FOCUSTable  | FOCUSDefine   |    |
-| accessReadLink        | proc  | FOCUSMaster   |  FILTER command |
+| accessLink        | FOCUS Table  | FOCUS Define   |    |
+| accessReadLink        | FOCUS procedure| FOCUS Master   |  FILTER command |
 
 
 <a name="graphical"></a>
 # Sample graphical view in Enlighten
-![Easytrieve Links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.focus/main/flow1.JPG)
-![Easytrieve to SQL Links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.focus/main/flow2.JPG)
-![Easytrieve to SQL Links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.focus/main/flow3.JPG)
+![FOCUS flow1](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.focus/main/flow1.JPG)
+![FOCUS flow2](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.focus/main/flow2.JPG)
+![FOCUS flow3](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.focus/main/flow3.JPG)
 
 <a name="rules"></a>
 # List of quality rules
