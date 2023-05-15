@@ -177,3 +177,6 @@ none
 
 ## Version 1.0.1 Release Notes
 * Updated DMT Discoverer to create single AU.
+
+## Version 1.0.2 Release Notes
+* Updated discoverer extension version in nuspec.
