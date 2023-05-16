@@ -180,3 +180,6 @@ none
 
 ## Version 1.0.2 Release Notes
 * Updated discoverer extension version in nuspec.
+
+## Version 1.0.3 Release Notes
+* Updated file extensions in metamodel file
