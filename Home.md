@@ -17,6 +17,7 @@ The extension is published under GNU LGPL v3 open source license
 - [What results can you expect?](#expect)
    - [List of custom objects](#objects)
    - [List of links between custom objects](#links)
+   - [List of links with other objects](#linksother)
    - [Sample graphical view in Enlighten](#graphical)
    - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
@@ -139,13 +140,19 @@ The following objects will be displayed in CAST Enlighten.
 This translates to the following in CAST Enlighten: 
 
 <a name="links"></a>
-
-
 # List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
 | accessLink        | FOCUS Table  | FOCUS Define   |    |
 | accessReadLink        | FOCUS Procedure| FOCUS Master   |  FILTER command |
+
+<a name="linksother"></a>
+# List of links with other  objects
+| link type       | Caller type     | Callee type     | Comment                                                         | 
+| ----------------|:----------------|:----------------|:----------------------------------------------------------------|
+| callLink        | JCL Step        | FOCUS Procedure |                                                                 |
+| callLink        | CTL (?)         | FOCUS Procedure |                                                                 |
+| xxxLink         | FOCUS Master    | JCL Dataset     |                                                                 |
 
 
 <a name="graphical"></a>
