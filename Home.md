@@ -183,3 +183,6 @@ none
 
 ## Version 1.0.3 Release Notes
 * Updated file extensions in metamodel file
+
+## Version 1.0.4 Release Notes
+* created link between jcl step to focus procedure, ctl to focus procedure, focus master to jcl datasets.
