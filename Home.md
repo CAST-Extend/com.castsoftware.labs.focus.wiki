@@ -151,8 +151,9 @@ This translates to the following in CAST Enlighten: 
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
 | callLink        | JCL Step        | FOCUS Procedure |                                                                 |
-| callLink        | CTL (?)         | FOCUS Procedure |                                                                 |
-| xxxLink         | FOCUS Master    | JCL Dataset     |                                                                 |
+| callLink        | CTL Program      | FOCUS Procedure |                                                                 |
+| prototypeLink   | FOCUS Data Source | JCL Dataset     |                                                                 |
+| callLink        | FOCUS Procedure | FOCUS Procedure    |                                                                 |
 
 
 <a name="graphical"></a>
@@ -160,6 +161,7 @@ This translates to the following in CAST Enlighten: 
 ![FOCUS flow1](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.focus/main/flow1.JPG)
 ![FOCUS flow2](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.focus/main/flow2.JPG)
 ![FOCUS flow3](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.focus/main/flow3.JPG)
+![ctl to focus flow](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.focus/main/ctl.JPG)
 
 <a name="rules"></a>
 # List of quality rules
