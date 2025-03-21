@@ -195,3 +195,5 @@ none
 
 ## Version 1.0.4 Release Notes
 * created link between jcl step to focus procedure, ctl to focus procedure, focus master to jcl datasets.
+## Version 1.0.7 Release Notes
+* Added Linux compatability
